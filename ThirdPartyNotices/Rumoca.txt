@@ -1,0 +1,7 @@
+Rumoca 0.9.20
+Copyright the Rumoca contributors.
+Licensed under the Apache License, Version 2.0.
+https://github.com/CogniPilot/rumoca
+
+Systems Lab redistributes the official unmodified rumoca-macos-aarch64 and
+rumoca-lsp-macos-aarch64 release executables.

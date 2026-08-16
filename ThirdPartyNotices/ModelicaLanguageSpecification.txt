@@ -1,0 +1,14 @@
+Modelica Language Specification 3.7
+Copyright 1998-2026 Modelica Association.
+https://github.com/modelica/ModelicaSpecification/releases/tag/v3.7
+
+Systems Lab redistributes the complete, unmodified official MLS.pdf for offline
+reference. Modelica is a registered trademark of the Modelica Association.
+
+The specification is published under the Creative Commons
+Attribution-ShareAlike 4.0 International licence (CC-BY-SA-4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The document is redistributed verbatim and unmodified. It is bundled alongside
+the application, not incorporated into it, so the share-alike term applies to
+the specification itself rather than to Systems Lab.
